@@ -68,11 +68,11 @@ The system processes user input using **NLP techniques**, converts the text into
 
 ### 1. Clone the repository
 
-git clone https://github.com/BIGSMOKE18/AI-fake-news-detector.git
+git clone https://github.com/ben10eyson/AI_Fake_News_Detector.git
 
 ### 2. Navigate to the project folder
 
-cd AI-fake-news-detector
+cd AI_Fake_News_Detector
 
 ### 3. Install backend dependencies
 
@@ -123,9 +123,9 @@ Confidence Score: 87%
 
 ## 👨‍💻 Author
 
-Ayush Dhar  
+Rudraksh Ganjoo  
 
-Final Year IT Engineering Student
+Final Year AI & DS Student
 
 ---
 
